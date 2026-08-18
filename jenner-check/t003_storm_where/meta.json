@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_storm_where",
+  "source_file": "week1_demo/whereclause.sas",
+  "source_blob_sha": "b1ca4fc198be04c24dc156fe24041f0d01d3dd8b",
+  "source_commit": "c538a2eb82d0a3221dbfd0a8913540602ed3e4b1",
+  "notes": "whereclause.sas reads pg1.storm_summary, an external libname dataset not present in the repo. Substituted a small inline DATALINES block matching the columns the script actually reads (Name, Basin, Type, MinPressure, MaxWindMPH). The PROC PRINT + WHERE...LIKE logic is unmodified from the original."
+}

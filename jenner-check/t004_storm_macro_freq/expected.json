@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-18T18:48:58.430710+00:00",
+  "_captured_run_id": "r_0f423d78556449d8a73c2d5b5e5df1df",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA storm_summary",
+    "NOTE: Read 8 rows from DATALINES.",
+    "NOTE: PROC MEANS",
+    "NOTE: PROC FREQ",
+    "NOTE: PROC PRINT completed: 4 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

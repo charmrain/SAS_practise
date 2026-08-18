@@ -1,0 +1,210 @@
+
+  Obs  Reg  Type       ParkName  DayVisits  TentCampers  RVCampers
+-----  ---  ----  -------------  ---------  -----------  ---------
+    1  MW   NP    Isle_Royale        15234          842        210
+    2  SE   NP    Everglades         98211         1560        980
+    3  IM   NP    Zion              412000         3200       2100
+    4  PW   NP    Olympic            58230         1890        740
+    5  AK   NP    Denali             12034          410         88
+    6  NE   NP    Acadia            220345         2740       1600
+    7  MW   NM    Effigy_Mounds       8210          120         35
+    8  SE   NM    Fort_Matanzas       3120           40         12
+    9  IM   NP    Grand_Canyon      602345         4100       2900
+   10  PW   NP    Mount_Rainier     134500         2010       1100
+
+                                                  The MEANS Procedure
+
+ Variable           N               Mean            Std Dev          Minimum            Maximum
+ ----------------------------------------------------------------------------------------------
+ DayVisits         10     156422.9000000     202214.0217797     3120.0000000     602345.0000000
+ TentCampers       10       1691.2000000       1370.1131178       40.0000000       4100.0000000
+ RVCampers         10        976.5000000        978.4165496       12.0000000       2900.0000000
+ ----------------------------------------------------------------------------------------------
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  DayVisits
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                   156422.900000    Sum Observations      1564229.000000
+Std Deviation          202214.021780    Variance              40890510604.322220
+Skewness                    1.541761    Kurtosis                    1.638412
+Uncorrected SS        612695831883.000000    Corrected SS          368014595438.899963
+Coeff Variation           129.273925    Std Error Mean          63945.688365
+
+                Basic Statistical Measures                
+
+Location                 Variability                      
+--------  -------------  -------------  ------------------
+Mean      156422.900000  Std Deviation       202214.021780
+Median     78220.500000  Variance       40890510604.322220
+Mode                  .  Range               599225.000000
+
+Quantiles (Definition 5) 
+
+Quantile         Estimate
+----------  -------------
+0% Min        3120.000000
+1%            3120.000000
+5%            3120.000000
+10%           5665.000000
+25% Q1       12034.000000
+50% Median   78220.500000
+75% Q3      220345.000000
+90%         507172.500000
+95%         602345.000000
+99%         602345.000000
+100% Max    602345.000000
+
+             Extreme Observations              
+
+        Lowest                  Highest
+       Value       Obs          Value       Obs
+------------  --------  -------------  --------
+ 3120.000000         8   98211.000000         2
+ 8210.000000         7  134500.000000        10
+12034.000000         5  220345.000000         6
+15234.000000         1  412000.000000         3
+58230.000000         4  602345.000000         9
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  2.446184    Pr > |t|    0.0370
+                                    Sign           M         5    Pr >= |M|   0.0020
+                                    Signed Rank    S      27.5    Pr >= |S|   0.0020
+
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  TentCampers
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                     1691.200000    Sum Observations        16912.000000
+Std Deviation            1370.113118    Variance              1877209.955556
+Skewness                    0.405375    Kurtosis                   -0.820522
+Uncorrected SS        45496464.000000    Corrected SS          16894889.600000
+Coeff Variation            81.014257    Std Error Mean            433.267810
+
+             Basic Statistical Measures             
+
+Location               Variability                  
+--------  -----------  -------------  --------------
+Mean      1691.200000  Std Deviation     1370.113118
+Median    1725.000000  Variance       1877209.955556
+Mode                .  Range             4060.000000
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min        40.000000
+1%            40.000000
+5%            40.000000
+10%           80.000000
+25% Q1       410.000000
+50% Median  1725.000000
+75% Q3      2740.000000
+90%         3650.000000
+95%         4100.000000
+99%         4100.000000
+100% Max    4100.000000
+
+            Extreme Observations            
+
+       Lowest                 Highest
+      Value       Obs        Value       Obs
+-----------  --------  -----------  --------
+  40.000000         8  1890.000000         4
+ 120.000000         7  2010.000000        10
+ 410.000000         5  2740.000000         6
+ 842.000000         1  3200.000000         3
+1560.000000         2  4100.000000         9
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.903359    Pr > |t|    0.0036
+                                    Sign           M         5    Pr >= |M|   0.0020
+                                    Signed Rank    S      27.5    Pr >= |S|   0.0020
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  RVCampers
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                      976.500000    Sum Observations         9765.000000
+Std Deviation             978.416550    Variance               957298.944444
+Skewness                    0.872255    Kurtosis                   -0.039041
+Uncorrected SS        18151213.000000    Corrected SS          8615690.500000
+Coeff Variation           100.196267    Std Error Mean            309.402480
+
+            Basic Statistical Measures            
+
+Location              Variability                 
+--------  ----------  -------------  -------------
+Mean      976.500000  Std Deviation     978.416550
+Median    860.000000  Variance       957298.944444
+Mode               .  Range            2888.000000
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min        12.000000
+1%            12.000000
+5%            12.000000
+10%           23.500000
+25% Q1        88.000000
+50% Median   860.000000
+75% Q3      1600.000000
+90%         2500.000000
+95%         2900.000000
+99%         2900.000000
+100% Max    2900.000000
+
+           Extreme Observations            
+
+       Lowest                Highest
+     Value       Obs        Value       Obs
+----------  --------  -----------  --------
+ 12.000000         8   980.000000         2
+ 35.000000         7  1100.000000        10
+ 88.000000         5  1600.000000         6
+210.000000         1  2100.000000         3
+740.000000         4  2900.000000         9
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.156083    Pr > |t|    0.0116
+                                    Sign           M         5    Pr >= |M|   0.0020
+                                    Signed Rank    S      27.5    Pr >= |S|   0.0020
+
+                                                   The FREQ Procedure
+
+                                 Cumulative    Cumulative
+Reg    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+AK             1     10.00            1        10.00
+IM             2     20.00            3        30.00
+MW             2     20.00            5        50.00
+NE             1     10.00            6        60.00
+PW             2     20.00            8        80.00
+SE             2     20.00           10       100.00
+
+                                  Cumulative    Cumulative
+Type    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+NM              2     20.00            2        20.00
+NP              8     80.00           10       100.00

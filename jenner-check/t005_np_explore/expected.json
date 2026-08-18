@@ -1,0 +1,22 @@
+{
+  "_captured_at": "2026-08-18T18:49:27.581759+00:00",
+  "_captured_run_id": "r_673cfbafa55641048003999540387ec0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA np_summary",
+    "NOTE: Read 10 rows from DATALINES.",
+    "NOTE: PROC PRINT completed: 10 observations printed, 6 variables",
+    "NOTE: PROC MEANS",
+    "NOTE: PROC UNIVARIATE",
+    "NOTE: PROC FREQ"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
