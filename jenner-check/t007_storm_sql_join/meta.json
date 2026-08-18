@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_storm_sql_join",
+  "source_file": "week1_demo/assignment_explo.sas",
+  "source_blob_sha": "bb2525af2f2a686194e29ab23a937001c6d8851d",
+  "source_commit": "c538a2eb82d0a3221dbfd0a8913540602ed3e4b1",
+  "notes": "Inner-join PROC SQL slice from assignment_explo.sas, which reads pg1.storm_summary and pg1.storm_basincodes. Substituted two small inline DATALINES blocks matching the columns the query joins on and selects. The SELECT/INNER JOIN/ORDER BY logic is unmodified from the original."
+}

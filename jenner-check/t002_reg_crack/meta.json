@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_reg_crack",
+  "source_file": "week1_demo/test.sas",
+  "source_blob_sha": "d3988fc3b3a87bed0465c48b2ec5d13b9d0a4b4d",
+  "source_commit": "c538a2eb82d0a3221dbfd0a8913540602ed3e4b1",
+  "notes": "PROC REG portion of test.sas kept unmodified (inline datalines, model, and legacy plot statement). Dropped the trailing PROC DS2 block -- DS2 was removed from the Jenner product and is out of scope for this bundle."
+}

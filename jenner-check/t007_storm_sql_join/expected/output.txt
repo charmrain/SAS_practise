@@ -1,0 +1,10 @@
+Season  Name     Basin  BasinName        MaxWindMPH
+------  -------  -----  ---------------  ----------
+  2017  Zack     WP     Western Pacific         155
+  2017  Zeta     SP     South Pacific            95
+  2016  Bertha   AL     Atlantic                100
+  2016  Wanda    AL     Atlantic                140
+  2016  Zelda    AL     Atlantic                120
+  2015  Andrea   AL     Atlantic                 50
+  2015  Cyrus    EP     Eastern Pacific         110
+  2015  Yolanda  EP     Eastern Pacific          60

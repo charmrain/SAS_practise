@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_storm_macro_freq",
+  "source_file": "week1_demo/d_quotation_macro.sas",
+  "source_blob_sha": "ef43bf5763eb475d67bb5d448231d65fee4a173e",
+  "source_commit": "c538a2eb82d0a3221dbfd0a8913540602ed3e4b1",
+  "notes": "d_quotation_macro.sas reads pg1.storm_summary. Substituted a small inline DATALINES block (Basin, Type, MaxWindMPH, MinPressure). The %LET macro variable, its use in the WHERE clause across PROC MEANS/FREQ/PRINT, and the exercise commentary are unmodified from the original."
+}

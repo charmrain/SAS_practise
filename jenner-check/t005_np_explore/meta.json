@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_np_explore",
+  "source_file": "week1_demo/explo_print_means_freq.sas",
+  "source_blob_sha": "5236bf8d04387b15d39776342b2bf42a9d292a68",
+  "source_commit": "c538a2eb82d0a3221dbfd0a8913540602ed3e4b1",
+  "notes": "explo_print_means_freq.sas reads pg1.np_summary. Substituted a small inline DATALINES block matching the columns the script reads (Reg, Type, ParkName, DayVisits, TentCampers, RVCampers). The PROC PRINT/MEANS/UNIVARIATE/FREQ sequence and VAR/TABLES statements are unmodified from the original."
+}

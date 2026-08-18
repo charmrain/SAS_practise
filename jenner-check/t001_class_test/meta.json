@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_class_test",
+  "source_file": "week1_demo/class_test.sas",
+  "source_blob_sha": "8d3a14c7d6a7affa04568d8bbf8aea0b24f158b4",
+  "source_commit": "c538a2eb82d0a3221dbfd0a8913540602ed3e4b1",
+  "notes": "Byte-identical copy of class_test.sas: loads sashelp.class and prints it. No substitution needed -- runs as-authored."
+}

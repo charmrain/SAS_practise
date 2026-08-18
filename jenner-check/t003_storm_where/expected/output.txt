@@ -1,0 +1,7 @@
+
+  Obs   Name  Basin       Type  MinPressure  MaxWindMPH
+-----  -----  -----  ---------  -----------  ----------
+    1  Zelda  AL     Hurricane          955         120
+    4  Zack   WP     TypHoon            920         155
+    7  Zeta   AL     Hurricane          980          95
+

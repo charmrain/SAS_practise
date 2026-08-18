@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-18T18:48:08.018524+00:00",
+  "_captured_run_id": "r_8b470e2419a34bdb91e193ba546f0b63",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA crack",
+    "NOTE: Read 5 rows from DATALINES.",
+    "NOTE: Wrote crack (5 rows, 3 columns).",
+    "NOTE: PROC REG data=crack",
+    "NOTE: PROC REG: processed 1 job(s) in batch"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

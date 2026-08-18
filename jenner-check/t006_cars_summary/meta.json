@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_cars_summary",
+  "source_file": "week1_demo/assignment_explo.sas",
+  "source_blob_sha": "bb2525af2f2a686194e29ab23a937001c6d8851d",
+  "source_commit": "c538a2eb82d0a3221dbfd0a8913540602ed3e4b1",
+  "notes": "Self-contained cars_update slice from assignment_explo.sas (sashelp.cars -- no external libname). PROC MEANS/PROC PRINT with labels kept unmodified from the original."
+}
